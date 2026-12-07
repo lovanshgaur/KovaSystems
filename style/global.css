@@ -1,0 +1,68 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap");
+:root {
+  /* Colors */
+  --bg-primary: #0b0d10;
+  --bg-surface: #13171e;
+  --bg-surface-hover: #1a2029;
+  --border-subtle: #232a35;
+  --text-primary: #f3f5f8;
+  --text-secondary: #94a0b2;
+  --accent-primary: #ff5a1f;
+  --accent-hover: #e04810;
+  --status-success: #10b981;
+  --status-warning: #f59e0b;
+  /* Fonts */
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-text: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  /* Utils */
+  --spacing-sm: -0.025em;
+  --spacing-l: 0.25em;
+  --spacing-xl: 0.5em;
+  --radius-sm: 0.25rem;
+  --radius-l: 0.5rem;
+  --radius-xl: 0.75rem;
+}
+
+/* Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: var(--font-text);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul[role="list"],
+ol[role="list"] {
+  list-style: none;
+}
